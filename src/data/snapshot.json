@@ -1,18 +1,18 @@
 {
   "schemaVersion": 1,
-  "fetchedAt": "2026-11-30T06:45:22.172Z",
+  "fetchedAt": "2026-12-01T06:45:47.572Z",
   "sources": {
     "github": {
       "ok": true,
-      "lastSuccessAt": "2026-11-30T06:45:22.172Z"
+      "lastSuccessAt": "2026-12-01T06:45:47.572Z"
     },
     "npm": {
       "ok": true,
-      "lastSuccessAt": "2026-11-30T06:45:22.172Z"
+      "lastSuccessAt": "2026-12-01T06:45:47.572Z"
     },
     "crates": {
       "ok": true,
-      "lastSuccessAt": "2026-11-30T06:45:22.172Z"
+      "lastSuccessAt": "2026-12-01T06:45:47.572Z"
     }
   },
   "user": {
@@ -21,7 +21,7 @@
     "followers": 212,
     "publicRepos": 141,
     "createdAt": "2012-09-17T12:49:05Z",
-    "contributionsLastYear": 11475,
+    "contributionsLastYear": 11477,
     "contributionWeeks": [
       67,
       178,
@@ -75,7 +75,7 @@
       354,
       242,
       368,
-      2
+      4
     ]
   },
   "repos": [
@@ -216,7 +216,7 @@
         "url": "https://github.com/rodrigogs/whats-reader/releases/tag/v1.31.0"
       },
       "releaseCount": 93,
-      "releaseDownloads": 8814
+      "releaseDownloads": 8883
     },
     {
       "name": "nodejs-web-jade-scaffold",
@@ -2709,7 +2709,7 @@
         "Vitest"
       ],
       "createdAt": "2026-09-28T20:50:59Z",
-      "pushedAt": "2026-11-29T06:33:25Z",
+      "pushedAt": "2026-11-30T07:46:36Z",
       "archived": false,
       "fork": false,
       "license": null,
@@ -3687,7 +3687,7 @@
     {
       "repo": "NousResearch/hermes-agent",
       "url": "https://github.com/NousResearch/hermes-agent",
-      "stars": 267097,
+      "stars": 267365,
       "mergedPrs": 0,
       "prsOpened": 40,
       "commits": 1,
@@ -3699,7 +3699,7 @@
     {
       "repo": "RocketChat/Rocket.Chat",
       "url": "https://github.com/RocketChat/Rocket.Chat",
-      "stars": 46523,
+      "stars": 46552,
       "mergedPrs": 1,
       "prsOpened": 1,
       "commits": 2,
@@ -3717,7 +3717,7 @@
     {
       "repo": "nesquena/hermes-webui",
       "url": "https://github.com/nesquena/hermes-webui",
-      "stars": 19671,
+      "stars": 19680,
       "mergedPrs": 5,
       "prsOpened": 8,
       "commits": 52,
@@ -3755,7 +3755,7 @@
     {
       "repo": "moleculerjs/moleculer",
       "url": "https://github.com/moleculerjs/moleculer",
-      "stars": 6385,
+      "stars": 6384,
       "mergedPrs": 1,
       "prsOpened": 1,
       "commits": 4,
@@ -3767,6 +3767,24 @@
           "title": "Refactored health status provider",
           "url": "https://github.com/moleculerjs/moleculer/pull/38",
           "mergedAt": "2017-06-09T16:39:50Z"
+        }
+      ]
+    },
+    {
+      "repo": "Geocld/XStreaming",
+      "url": "https://github.com/Geocld/XStreaming",
+      "stars": 972,
+      "mergedPrs": 1,
+      "prsOpened": 1,
+      "commits": 2,
+      "firstAt": "2026-11-29T18:54:08.000-03:00",
+      "lastAt": "2026-11-30T01:56:59Z",
+      "proofUrl": "https://github.com/Geocld/XStreaming/pulls?q=is%3Apr+author%3Arodrigogs",
+      "highlights": [
+        {
+          "title": "Fix portrait lock after leaving a stream on Android TV",
+          "url": "https://github.com/Geocld/XStreaming/pull/347",
+          "mergedAt": "2026-12-01T05:51:43Z"
         }
       ]
     },
@@ -3812,6 +3830,6 @@
     "repos": 93,
     "monthlyDownloads": 31504,
     "packages": 43,
-    "releaseDownloads": 8864
+    "releaseDownloads": 8933
   }
 }
