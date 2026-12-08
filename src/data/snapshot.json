@@ -1,18 +1,18 @@
 {
   "schemaVersion": 1,
-  "fetchedAt": "2026-12-07T06:44:28.584Z",
+  "fetchedAt": "2026-12-08T06:33:33.025Z",
   "sources": {
     "github": {
       "ok": true,
-      "lastSuccessAt": "2026-12-07T06:44:28.584Z"
+      "lastSuccessAt": "2026-12-08T06:33:33.025Z"
     },
     "npm": {
       "ok": true,
-      "lastSuccessAt": "2026-12-07T06:44:28.584Z"
+      "lastSuccessAt": "2026-12-08T06:33:33.025Z"
     },
     "crates": {
       "ok": true,
-      "lastSuccessAt": "2026-12-07T06:44:28.584Z"
+      "lastSuccessAt": "2026-12-08T06:33:33.025Z"
     }
   },
   "user": {
@@ -21,7 +21,7 @@
     "followers": 213,
     "publicRepos": 141,
     "createdAt": "2012-09-17T12:49:05Z",
-    "contributionsLastYear": 11491,
+    "contributionsLastYear": 11514,
     "contributionWeeks": [
       178,
       7,
@@ -74,8 +74,8 @@
       355,
       245,
       367,
-      72,
-      10
+      71,
+      34
     ]
   },
   "repos": [
@@ -216,7 +216,7 @@
         "url": "https://github.com/rodrigogs/whats-reader/releases/tag/v1.31.0"
       },
       "releaseCount": 93,
-      "releaseDownloads": 9285
+      "releaseDownloads": 9304
     },
     {
       "name": "nodejs-web-jade-scaffold",
@@ -716,7 +716,7 @@
       "description": "pornhub API library",
       "homepage": null,
       "stars": 7,
-      "forks": 1,
+      "forks": 2,
       "language": "TypeScript",
       "languages": {
         "TypeScript": 148268,
@@ -1165,7 +1165,7 @@
       "topics": [],
       "frameworks": [],
       "createdAt": "2020-12-07T04:12:28Z",
-      "pushedAt": "2026-12-05T07:23:22Z",
+      "pushedAt": "2026-12-07T07:27:42Z",
       "archived": false,
       "fork": false,
       "license": null,
@@ -2709,7 +2709,7 @@
         "Vitest"
       ],
       "createdAt": "2026-09-28T20:50:59Z",
-      "pushedAt": "2026-12-06T07:32:46Z",
+      "pushedAt": "2026-12-07T06:46:11Z",
       "archived": false,
       "fork": false,
       "license": null,
@@ -2898,7 +2898,7 @@
       "description": "Resolves debug namespace like magic.",
       "version": "1.0.0",
       "monthlyDownloads": 9210,
-      "yearlyDownloads": 88549,
+      "yearlyDownloads": 88937,
       "totalDownloads": null,
       "excluded": false
     },
@@ -2910,7 +2910,7 @@
       "description": "A mysql binlog listener running on Node.js",
       "version": "0.4.14",
       "monthlyDownloads": 8520,
-      "yearlyDownloads": 83515,
+      "yearlyDownloads": 83887,
       "totalDownloads": null,
       "excluded": false
     },
@@ -2922,7 +2922,7 @@
       "description": "A node.js package that watches a MySQL database and runs callbacks on matched events like updates on tables and/or specific columns.",
       "version": "0.6.0",
       "monthlyDownloads": 8225,
-      "yearlyDownloads": 82152,
+      "yearlyDownloads": 82529,
       "totalDownloads": null,
       "excluded": false
     },
@@ -2934,7 +2934,7 @@
       "description": "pornhub.com api implementation.",
       "version": "0.6.0",
       "monthlyDownloads": 2532,
-      "yearlyDownloads": 11685,
+      "yearlyDownloads": 11755,
       "totalDownloads": null,
       "excluded": false
     },
@@ -2946,7 +2946,7 @@
       "description": "A non date-based time calculator",
       "version": "2.1.3",
       "monthlyDownloads": 776,
-      "yearlyDownloads": 11657,
+      "yearlyDownloads": 11732,
       "totalDownloads": null,
       "excluded": false
     },
@@ -2958,7 +2958,7 @@
       "description": "xvideos.com api implementation.",
       "version": "3.2.2",
       "monthlyDownloads": 719,
-      "yearlyDownloads": 3624,
+      "yearlyDownloads": 3631,
       "totalDownloads": null,
       "excluded": false
     },
@@ -2970,7 +2970,7 @@
       "description": "[![Build Status](https://travis-ci.org/rodrigogs/mongoose-timezone.svg?branch=master)](https://travis-ci.org/rodrigogs/mongoose-timezone) [![Code Climate](https://codeclimate.com/github/rodrigogs/mongoose-timezone/badges/gpa.svg)](https://codeclimate.com/",
       "version": "1.3.0",
       "monthlyDownloads": 674,
-      "yearlyDownloads": 17822,
+      "yearlyDownloads": 17862,
       "totalDownloads": null,
       "excluded": false
     },
@@ -2982,7 +2982,7 @@
       "description": "Baileys Store",
       "version": "2.0.0",
       "monthlyDownloads": 633,
-      "yearlyDownloads": 13964,
+      "yearlyDownloads": 13981,
       "totalDownloads": null,
       "excluded": false
     },
@@ -2994,7 +2994,7 @@
       "description": "# Install ```bash $ npm install involves-changelog --save ```",
       "version": "0.4.0",
       "monthlyDownloads": 144,
-      "yearlyDownloads": 1043,
+      "yearlyDownloads": 1067,
       "totalDownloads": null,
       "excluded": false
     },
@@ -3018,7 +3018,7 @@
       "description": "Bidirectional dot notation conversion.",
       "version": "1.1.2",
       "monthlyDownloads": 119,
-      "yearlyDownloads": 799,
+      "yearlyDownloads": 813,
       "totalDownloads": null,
       "excluded": false
     },
@@ -3030,7 +3030,7 @@
       "description": "This promise pool keeps looping `Promise.all`'s promises until the last generator item is submitted to the processor.",
       "version": "2.0.0",
       "monthlyDownloads": 108,
-      "yearlyDownloads": 1482,
+      "yearlyDownloads": 1488,
       "totalDownloads": null,
       "excluded": false
     },
@@ -3042,7 +3042,7 @@
       "description": "Easy way to get a VPN connection.",
       "version": "1.3.1",
       "monthlyDownloads": 108,
-      "yearlyDownloads": 1052,
+      "yearlyDownloads": 1068,
       "totalDownloads": null,
       "excluded": false
     },
@@ -3054,7 +3054,7 @@
       "description": "TypeScript SDK for the FocusNFe Brazilian fiscal document API",
       "version": "0.1.0",
       "monthlyDownloads": 106,
-      "yearlyDownloads": 1963,
+      "yearlyDownloads": 1964,
       "totalDownloads": null,
       "excluded": false
     },
@@ -3066,7 +3066,7 @@
       "description": "Plugin for Mongoose that turns duplicate errors into regular Mongoose validation errors",
       "version": "0.1.0",
       "monthlyDownloads": 103,
-      "yearlyDownloads": 1077,
+      "yearlyDownloads": 1079,
       "totalDownloads": null,
       "excluded": false
     },
@@ -3078,7 +3078,7 @@
       "description": "A proxy crawler.",
       "version": "2.0.0",
       "monthlyDownloads": 101,
-      "yearlyDownloads": 510,
+      "yearlyDownloads": 516,
       "totalDownloads": null,
       "excluded": false
     },
@@ -3090,7 +3090,7 @@
       "description": "Page scrapper that retrieves proxy server information from FreeProxyLists website",
       "version": "0.4.1",
       "monthlyDownloads": 99,
-      "yearlyDownloads": 707,
+      "yearlyDownloads": 712,
       "totalDownloads": null,
       "excluded": false
     },
@@ -3102,7 +3102,7 @@
       "description": "### Install ```bash $ npm install involves-changelog-store -g ```",
       "version": "0.3.0",
       "monthlyDownloads": 91,
-      "yearlyDownloads": 764,
+      "yearlyDownloads": 777,
       "totalDownloads": null,
       "excluded": false
     },
@@ -3114,7 +3114,7 @@
       "description": "Page scrapper that retrieves proxy server information from HideMyAss website",
       "version": "0.4.0",
       "monthlyDownloads": 78,
-      "yearlyDownloads": 687,
+      "yearlyDownloads": 691,
       "totalDownloads": null,
       "excluded": false
     },
@@ -3150,7 +3150,7 @@
       "description": "Serverless Framework - Build web, mobile and IoT applications with serverless architectures using AWS Lambda, Azure Functions, Google CloudFunctions & more",
       "version": "3.22.0-patched",
       "monthlyDownloads": 62,
-      "yearlyDownloads": 231,
+      "yearlyDownloads": 232,
       "totalDownloads": null,
       "excluded": true
     },
@@ -3162,7 +3162,7 @@
       "description": "Load environment variables from the cloud. cenv may be loaded from the code or used as a cli.",
       "version": "1.0.0-alpha",
       "monthlyDownloads": 51,
-      "yearlyDownloads": 422,
+      "yearlyDownloads": 425,
       "totalDownloads": null,
       "excluded": false
     },
@@ -3174,7 +3174,7 @@
       "description": "Sarahah flodder",
       "version": "2.0.0",
       "monthlyDownloads": 51,
-      "yearlyDownloads": 390,
+      "yearlyDownloads": 399,
       "totalDownloads": null,
       "excluded": false
     },
@@ -3186,7 +3186,7 @@
       "description": null,
       "version": "0.0.0",
       "monthlyDownloads": 51,
-      "yearlyDownloads": 1087,
+      "yearlyDownloads": 1091,
       "totalDownloads": null,
       "excluded": true
     },
@@ -3234,7 +3234,7 @@
       "description": "Resilient PostgreSQL dump & restore with direct COPY protocol",
       "version": "0.1.4",
       "monthlyDownloads": 36,
-      "yearlyDownloads": 789,
+      "yearlyDownloads": 790,
       "totalDownloads": null,
       "excluded": false
     },
@@ -3246,7 +3246,7 @@
       "description": "Simple library created in a hurry to test and log HTTP requests.",
       "version": "0.1.1",
       "monthlyDownloads": 35,
-      "yearlyDownloads": 207,
+      "yearlyDownloads": 208,
       "totalDownloads": null,
       "excluded": false
     },
@@ -3258,7 +3258,7 @@
       "description": "[![Build Status](https://travis-ci.org/apogeu/apogeu.svg?branch=master)](https://travis-ci.org/apogeu/apogeu) [![Code Climate](https://codeclimate.com/github/apogeu/apogeu/badges/gpa.svg)](https://codeclimate.com/github/apogeu/apogeu) [![Dependency Status",
       "version": "0.1.1",
       "monthlyDownloads": 34,
-      "yearlyDownloads": 280,
+      "yearlyDownloads": 281,
       "totalDownloads": null,
       "excluded": false
     },
@@ -3330,7 +3330,7 @@
       "description": "[![Build Status](https://travis-ci.org/rodrigogs/fastify-router.svg?branch=master)](https://travis-ci.org/rodrigogs/fastify-router) [![Code Climate](https://codeclimate.com/github/rodrigogs/fastify-router/badges/gpa.svg)](https://codeclimate.com/github/ro",
       "version": "1.1.0",
       "monthlyDownloads": 30,
-      "yearlyDownloads": 335,
+      "yearlyDownloads": 337,
       "totalDownloads": null,
       "excluded": false
     },
@@ -3582,7 +3582,7 @@
       "description": "",
       "version": "0.0.0",
       "monthlyDownloads": 15,
-      "yearlyDownloads": 121,
+      "yearlyDownloads": 122,
       "totalDownloads": null,
       "excluded": true
     },
@@ -3687,7 +3687,7 @@
     {
       "repo": "NousResearch/hermes-agent",
       "url": "https://github.com/NousResearch/hermes-agent",
-      "stars": 268836,
+      "stars": 269088,
       "mergedPrs": 0,
       "prsOpened": 40,
       "commits": 1,
@@ -3699,7 +3699,7 @@
     {
       "repo": "RocketChat/Rocket.Chat",
       "url": "https://github.com/RocketChat/Rocket.Chat",
-      "stars": 46659,
+      "stars": 46637,
       "mergedPrs": 1,
       "prsOpened": 1,
       "commits": 2,
@@ -3717,7 +3717,7 @@
     {
       "repo": "nesquena/hermes-webui",
       "url": "https://github.com/nesquena/hermes-webui",
-      "stars": 19745,
+      "stars": 19755,
       "mergedPrs": 5,
       "prsOpened": 8,
       "commits": 52,
@@ -3773,7 +3773,7 @@
     {
       "repo": "Geocld/XStreaming",
       "url": "https://github.com/Geocld/XStreaming",
-      "stars": 984,
+      "stars": 988,
       "mergedPrs": 1,
       "prsOpened": 1,
       "commits": 2,
@@ -3830,6 +3830,6 @@
     "repos": 93,
     "monthlyDownloads": 33283,
     "packages": 43,
-    "releaseDownloads": 9356
+    "releaseDownloads": 9375
   }
 }
