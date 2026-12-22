@@ -1,18 +1,18 @@
 {
   "schemaVersion": 1,
-  "fetchedAt": "2026-12-21T06:40:16.961Z",
+  "fetchedAt": "2026-12-22T06:32:10.262Z",
   "sources": {
     "github": {
       "ok": true,
-      "lastSuccessAt": "2026-12-21T06:40:16.961Z"
+      "lastSuccessAt": "2026-12-22T06:32:10.262Z"
     },
     "npm": {
       "ok": true,
-      "lastSuccessAt": "2026-12-21T06:40:16.961Z"
+      "lastSuccessAt": "2026-12-22T06:32:10.262Z"
     },
     "crates": {
       "ok": true,
-      "lastSuccessAt": "2026-12-21T06:40:16.961Z"
+      "lastSuccessAt": "2026-12-22T06:32:10.262Z"
     }
   },
   "user": {
@@ -21,7 +21,7 @@
     "followers": 214,
     "publicRepos": 141,
     "createdAt": "2012-09-17T12:49:05Z",
-    "contributionsLastYear": 12190,
+    "contributionsLastYear": 12234,
     "contributionWeeks": [
       38,
       61,
@@ -74,8 +74,8 @@
       367,
       71,
       441,
-      365,
-      73
+      367,
+      115
     ]
   },
   "repos": [
@@ -216,7 +216,7 @@
         "url": "https://github.com/rodrigogs/whats-reader/releases/tag/v1.31.0"
       },
       "releaseCount": 93,
-      "releaseDownloads": 9621
+      "releaseDownloads": 9637
     },
     {
       "name": "nodejs-web-jade-scaffold",
@@ -1165,7 +1165,7 @@
       "topics": [],
       "frameworks": [],
       "createdAt": "2020-12-07T04:12:28Z",
-      "pushedAt": "2026-12-20T07:22:44Z",
+      "pushedAt": "2026-12-21T07:25:27Z",
       "archived": false,
       "fork": false,
       "license": null,
@@ -2709,7 +2709,7 @@
         "Vitest"
       ],
       "createdAt": "2026-09-28T20:50:59Z",
-      "pushedAt": "2026-12-20T06:31:23Z",
+      "pushedAt": "2026-12-21T06:41:56Z",
       "archived": false,
       "fork": false,
       "license": null,
@@ -3687,7 +3687,7 @@
     {
       "repo": "NousResearch/hermes-agent",
       "url": "https://github.com/NousResearch/hermes-agent",
-      "stars": 274972,
+      "stars": 275291,
       "mergedPrs": 0,
       "prsOpened": 40,
       "commits": 1,
@@ -3699,7 +3699,7 @@
     {
       "repo": "RocketChat/Rocket.Chat",
       "url": "https://github.com/RocketChat/Rocket.Chat",
-      "stars": 46693,
+      "stars": 46716,
       "mergedPrs": 1,
       "prsOpened": 1,
       "commits": 2,
@@ -3717,7 +3717,7 @@
     {
       "repo": "nesquena/hermes-webui",
       "url": "https://github.com/nesquena/hermes-webui",
-      "stars": 19872,
+      "stars": 19880,
       "mergedPrs": 5,
       "prsOpened": 8,
       "commits": 52,
@@ -3773,7 +3773,7 @@
     {
       "repo": "Geocld/XStreaming",
       "url": "https://github.com/Geocld/XStreaming",
-      "stars": 1008,
+      "stars": 1009,
       "mergedPrs": 1,
       "prsOpened": 1,
       "commits": 2,
@@ -3830,6 +3830,6 @@
     "repos": 93,
     "monthlyDownloads": 40469,
     "packages": 43,
-    "releaseDownloads": 9692
+    "releaseDownloads": 9708
   }
 }
