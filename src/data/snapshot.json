@@ -1,18 +1,18 @@
 {
   "schemaVersion": 1,
-  "fetchedAt": "2027-01-01T06:33:18.064Z",
+  "fetchedAt": "2027-01-02T06:29:24.284Z",
   "sources": {
     "github": {
       "ok": true,
-      "lastSuccessAt": "2027-01-01T06:33:18.064Z"
+      "lastSuccessAt": "2027-01-02T06:29:24.284Z"
     },
     "npm": {
       "ok": true,
-      "lastSuccessAt": "2027-01-01T06:33:18.064Z"
+      "lastSuccessAt": "2027-01-02T06:29:24.284Z"
     },
     "crates": {
       "ok": true,
-      "lastSuccessAt": "2027-01-01T06:33:18.064Z"
+      "lastSuccessAt": "2027-01-02T06:29:24.284Z"
     }
   },
   "user": {
@@ -21,7 +21,7 @@
     "followers": 214,
     "publicRepos": 141,
     "createdAt": "2012-09-17T12:49:05Z",
-    "contributionsLastYear": 13845,
+    "contributionsLastYear": 13926,
     "contributionWeeks": [
       61,
       17,
@@ -75,7 +75,7 @@
       441,
       377,
       1272,
-      482
+      563
     ]
   },
   "repos": [
@@ -216,7 +216,7 @@
         "url": "https://github.com/rodrigogs/whats-reader/releases/tag/v1.31.0"
       },
       "releaseCount": 93,
-      "releaseDownloads": 10021
+      "releaseDownloads": 10086
     },
     {
       "name": "nodejs-web-jade-scaffold",
@@ -1165,7 +1165,7 @@
       "topics": [],
       "frameworks": [],
       "createdAt": "2020-12-07T04:12:28Z",
-      "pushedAt": "2026-12-31T07:23:26Z",
+      "pushedAt": "2027-01-01T07:23:41Z",
       "archived": false,
       "fork": false,
       "license": null,
@@ -2709,7 +2709,7 @@
         "Vitest"
       ],
       "createdAt": "2026-09-28T20:50:59Z",
-      "pushedAt": "2026-12-31T06:35:41Z",
+      "pushedAt": "2027-01-01T06:34:56Z",
       "archived": false,
       "fork": false,
       "license": null,
@@ -2897,8 +2897,8 @@
       "repo": null,
       "description": "Resolves debug namespace like magic.",
       "version": "1.0.0",
-      "monthlyDownloads": 10490,
-      "yearlyDownloads": 93819,
+      "monthlyDownloads": 10205,
+      "yearlyDownloads": 93835,
       "totalDownloads": null,
       "excluded": false
     },
@@ -2909,8 +2909,8 @@
       "repo": "mysql-events",
       "description": "A node.js package that watches a MySQL database and runs callbacks on matched events like updates on tables and/or specific columns.",
       "version": "0.6.0",
-      "monthlyDownloads": 10148,
-      "yearlyDownloads": 87747,
+      "monthlyDownloads": 9932,
+      "yearlyDownloads": 87779,
       "totalDownloads": null,
       "excluded": false
     },
@@ -2921,8 +2921,8 @@
       "repo": "zongji",
       "description": "A mysql binlog listener running on Node.js",
       "version": "0.4.14",
-      "monthlyDownloads": 10079,
-      "yearlyDownloads": 88820,
+      "monthlyDownloads": 9813,
+      "yearlyDownloads": 88845,
       "totalDownloads": null,
       "excluded": false
     },
@@ -2934,7 +2934,7 @@
       "description": "pornhub.com api implementation.",
       "version": "0.6.0",
       "monthlyDownloads": 2479,
-      "yearlyDownloads": 13836,
+      "yearlyDownloads": 13908,
       "totalDownloads": null,
       "excluded": false
     },
@@ -2945,8 +2945,8 @@
       "repo": "xvideos",
       "description": "xvideos.com api implementation.",
       "version": "3.2.2",
-      "monthlyDownloads": 2089,
-      "yearlyDownloads": 5221,
+      "monthlyDownloads": 2054,
+      "yearlyDownloads": 5245,
       "totalDownloads": null,
       "excluded": false
     },
@@ -2957,8 +2957,8 @@
       "repo": null,
       "description": "A non date-based time calculator",
       "version": "2.1.3",
-      "monthlyDownloads": 1773,
-      "yearlyDownloads": 12756,
+      "monthlyDownloads": 1720,
+      "yearlyDownloads": 12712,
       "totalDownloads": null,
       "excluded": false
     },
@@ -2969,8 +2969,8 @@
       "repo": "baileys-store",
       "description": "Baileys Store",
       "version": "2.0.0",
-      "monthlyDownloads": 842,
-      "yearlyDownloads": 11814,
+      "monthlyDownloads": 793,
+      "yearlyDownloads": 11780,
       "totalDownloads": null,
       "excluded": false
     },
@@ -2981,8 +2981,8 @@
       "repo": "mongoose-timezone",
       "description": "[![Build Status](https://travis-ci.org/rodrigogs/mongoose-timezone.svg?branch=master)](https://travis-ci.org/rodrigogs/mongoose-timezone) [![Code Climate](https://codeclimate.com/github/rodrigogs/mongoose-timezone/badges/gpa.svg)](https://codeclimate.com/",
       "version": "1.3.0",
-      "monthlyDownloads": 600,
-      "yearlyDownloads": 11055,
+      "monthlyDownloads": 590,
+      "yearlyDownloads": 10765,
       "totalDownloads": null,
       "excluded": false
     },
@@ -2994,7 +2994,7 @@
       "description": "# Install ```bash $ npm install involves-changelog --save ```",
       "version": "0.4.0",
       "monthlyDownloads": 330,
-      "yearlyDownloads": 1309,
+      "yearlyDownloads": 1310,
       "totalDownloads": null,
       "excluded": false
     },
@@ -3005,8 +3005,8 @@
       "repo": "easyvpn",
       "description": "Easy way to get a VPN connection.",
       "version": "1.3.1",
-      "monthlyDownloads": 329,
-      "yearlyDownloads": 1347,
+      "monthlyDownloads": 300,
+      "yearlyDownloads": 1350,
       "totalDownloads": null,
       "excluded": false
     },
@@ -3017,8 +3017,8 @@
       "repo": "punto",
       "description": "Bidirectional dot notation conversion.",
       "version": "1.1.2",
-      "monthlyDownloads": 235,
-      "yearlyDownloads": 999,
+      "monthlyDownloads": 223,
+      "yearlyDownloads": 1004,
       "totalDownloads": null,
       "excluded": false
     },
@@ -3030,19 +3030,7 @@
       "description": "### Install ```bash $ npm install involves-changelog-store -g ```",
       "version": "0.3.0",
       "monthlyDownloads": 215,
-      "yearlyDownloads": 935,
-      "totalDownloads": null,
-      "excluded": false
-    },
-    {
-      "registry": "npm",
-      "name": "hidemyass-scrapper",
-      "url": "https://www.npmjs.com/package/hidemyass-scrapper",
-      "repo": null,
-      "description": "Page scrapper that retrieves proxy server information from HideMyAss website",
-      "version": "0.4.0",
-      "monthlyDownloads": 210,
-      "yearlyDownloads": 862,
+      "yearlyDownloads": 936,
       "totalDownloads": null,
       "excluded": false
     },
@@ -3053,8 +3041,20 @@
       "repo": null,
       "description": "A TypeScript library designed to streamline queries and integrate with APIs like OpenAI GPT and others. The project is modular, making it simple to maintain and extend functionality.",
       "version": "1.0.0",
-      "monthlyDownloads": 203,
-      "yearlyDownloads": 509,
+      "monthlyDownloads": 210,
+      "yearlyDownloads": 517,
+      "totalDownloads": null,
+      "excluded": false
+    },
+    {
+      "registry": "npm",
+      "name": "hidemyass-scrapper",
+      "url": "https://www.npmjs.com/package/hidemyass-scrapper",
+      "repo": null,
+      "description": "Page scrapper that retrieves proxy server information from HideMyAss website",
+      "version": "0.4.0",
+      "monthlyDownloads": 208,
+      "yearlyDownloads": 848,
       "totalDownloads": null,
       "excluded": false
     },
@@ -3065,22 +3065,10 @@
       "repo": null,
       "description": "",
       "version": "0.0.7",
-      "monthlyDownloads": 170,
+      "monthlyDownloads": 169,
       "yearlyDownloads": 476,
       "totalDownloads": null,
       "excluded": true
-    },
-    {
-      "registry": "npm",
-      "name": "@rodrigogs/promise-pool",
-      "url": "https://www.npmjs.com/package/@rodrigogs/promise-pool",
-      "repo": "promise-pool",
-      "description": "This promise pool keeps looping `Promise.all`'s promises until the last generator item is submitted to the processor.",
-      "version": "2.0.0",
-      "monthlyDownloads": 169,
-      "yearlyDownloads": 1548,
-      "totalDownloads": null,
-      "excluded": false
     },
     {
       "registry": "npm",
@@ -3089,8 +3077,20 @@
       "repo": "asaas-sdk",
       "description": "[![CI](https://github.com/rodrigogs/asaas-sdk/actions/workflows/ci.yml/badge.svg)](https://github.com/rodrigogs/asaas-sdk/actions/workflows/ci.yml) [![npm version](https://img.shields.io/npm/v/%40rodrigogs%2Fasaas-sdk)](https://www.npmjs.com/package/@rodr",
       "version": "0.1.1",
-      "monthlyDownloads": 161,
-      "yearlyDownloads": 1685,
+      "monthlyDownloads": 163,
+      "yearlyDownloads": 1689,
+      "totalDownloads": null,
+      "excluded": false
+    },
+    {
+      "registry": "npm",
+      "name": "@rodrigogs/promise-pool",
+      "url": "https://www.npmjs.com/package/@rodrigogs/promise-pool",
+      "repo": "promise-pool",
+      "description": "This promise pool keeps looping `Promise.all`'s promises until the last generator item is submitted to the processor.",
+      "version": "2.0.0",
+      "monthlyDownloads": 162,
+      "yearlyDownloads": 1548,
       "totalDownloads": null,
       "excluded": false
     },
@@ -3101,8 +3101,8 @@
       "repo": "pulchra",
       "description": "[![Build Status](https://travis-ci.org/rodrigogs/pulchra.svg?branch=master)](https://travis-ci.org/rodrigogs/pulchra) [![Maintainability](https://api.codeclimate.com/v1/badges/a9e8a6a7fde22f6582b3/maintainability)](https://codeclimate.com/github/rodrigogs",
       "version": "1.0.7-aplha",
-      "monthlyDownloads": 160,
-      "yearlyDownloads": 484,
+      "monthlyDownloads": 158,
+      "yearlyDownloads": 482,
       "totalDownloads": null,
       "excluded": false
     },
@@ -3113,20 +3113,8 @@
       "repo": null,
       "description": "A proxy crawler.",
       "version": "2.0.0",
-      "monthlyDownloads": 153,
-      "yearlyDownloads": 639,
-      "totalDownloads": null,
-      "excluded": false
-    },
-    {
-      "registry": "npm",
-      "name": "freeproxylists-scrapper",
-      "url": "https://www.npmjs.com/package/freeproxylists-scrapper",
-      "repo": null,
-      "description": "Page scrapper that retrieves proxy server information from FreeProxyLists website",
-      "version": "0.4.1",
-      "monthlyDownloads": 146,
-      "yearlyDownloads": 804,
+      "monthlyDownloads": 141,
+      "yearlyDownloads": 641,
       "totalDownloads": null,
       "excluded": false
     },
@@ -3138,7 +3126,19 @@
       "description": "Sarahah flodder",
       "version": "2.0.0",
       "monthlyDownloads": 138,
-      "yearlyDownloads": 518,
+      "yearlyDownloads": 519,
+      "totalDownloads": null,
+      "excluded": false
+    },
+    {
+      "registry": "npm",
+      "name": "freeproxylists-scrapper",
+      "url": "https://www.npmjs.com/package/freeproxylists-scrapper",
+      "repo": null,
+      "description": "Page scrapper that retrieves proxy server information from FreeProxyLists website",
+      "version": "0.4.1",
+      "monthlyDownloads": 127,
+      "yearlyDownloads": 797,
       "totalDownloads": null,
       "excluded": false
     },
@@ -3149,8 +3149,8 @@
       "repo": "focusnfe-sdk",
       "description": "TypeScript SDK for the FocusNFe Brazilian fiscal document API",
       "version": "0.1.0",
-      "monthlyDownloads": 124,
-      "yearlyDownloads": 2091,
+      "monthlyDownloads": 125,
+      "yearlyDownloads": 2094,
       "totalDownloads": null,
       "excluded": false
     },
@@ -3162,7 +3162,7 @@
       "description": "Resilient PostgreSQL dump & restore with direct COPY protocol",
       "version": "0.1.4",
       "monthlyDownloads": 114,
-      "yearlyDownloads": 893,
+      "yearlyDownloads": 894,
       "totalDownloads": null,
       "excluded": false
     },
@@ -3173,8 +3173,20 @@
       "repo": null,
       "description": "Plugin for Mongoose that turns duplicate errors into regular Mongoose validation errors",
       "version": "0.1.0",
-      "monthlyDownloads": 112,
-      "yearlyDownloads": 1132,
+      "monthlyDownloads": 111,
+      "yearlyDownloads": 1131,
+      "totalDownloads": null,
+      "excluded": false
+    },
+    {
+      "registry": "npm",
+      "name": "@rodrigogs/fs",
+      "url": "https://www.npmjs.com/package/@rodrigogs/fs",
+      "repo": "fs",
+      "description": "Fluid and promisified file system helpers",
+      "version": "0.3.0",
+      "monthlyDownloads": 91,
+      "yearlyDownloads": 319,
       "totalDownloads": null,
       "excluded": false
     },
@@ -3185,20 +3197,20 @@
       "repo": null,
       "description": "Serverless Framework - Build web, mobile and IoT applications with serverless architectures using AWS Lambda, Azure Functions, Google CloudFunctions & more",
       "version": "3.22.0-patched",
-      "monthlyDownloads": 93,
-      "yearlyDownloads": 299,
+      "monthlyDownloads": 89,
+      "yearlyDownloads": 300,
       "totalDownloads": null,
       "excluded": true
     },
     {
       "registry": "npm",
-      "name": "@rodrigogs/fs",
-      "url": "https://www.npmjs.com/package/@rodrigogs/fs",
-      "repo": "fs",
-      "description": "Fluid and promisified file system helpers",
-      "version": "0.3.0",
-      "monthlyDownloads": 91,
-      "yearlyDownloads": 318,
+      "name": "@rodrigogs/serverless-bundle",
+      "url": "https://www.npmjs.com/package/@rodrigogs/serverless-bundle",
+      "repo": "serverless-bundle",
+      "description": "An extension of the serverless-webpack plugin that bundles your ES6 + TypeScript Node.js Lambda functions. Without node-sass.",
+      "version": "5.0.1",
+      "monthlyDownloads": 88,
+      "yearlyDownloads": 316,
       "totalDownloads": null,
       "excluded": false
     },
@@ -3209,20 +3221,8 @@
       "repo": null,
       "description": "[![Build Status](https://travis-ci.org/apogeu/apogeu.svg?branch=master)](https://travis-ci.org/apogeu/apogeu) [![Code Climate](https://codeclimate.com/github/apogeu/apogeu/badges/gpa.svg)](https://codeclimate.com/github/apogeu/apogeu) [![Dependency Status",
       "version": "0.1.1",
-      "monthlyDownloads": 91,
+      "monthlyDownloads": 84,
       "yearlyDownloads": 353,
-      "totalDownloads": null,
-      "excluded": false
-    },
-    {
-      "registry": "npm",
-      "name": "@rodrigogs/serverless-bundle",
-      "url": "https://www.npmjs.com/package/@rodrigogs/serverless-bundle",
-      "repo": "serverless-bundle",
-      "description": "An extension of the serverless-webpack plugin that bundles your ES6 + TypeScript Node.js Lambda functions. Without node-sass.",
-      "version": "5.0.1",
-      "monthlyDownloads": 90,
-      "yearlyDownloads": 317,
       "totalDownloads": null,
       "excluded": false
     },
@@ -3233,7 +3233,7 @@
       "repo": null,
       "description": "### Install ```bash $ npm install involves-changelog-server -g ```",
       "version": "0.3.0",
-      "monthlyDownloads": 80,
+      "monthlyDownloads": 79,
       "yearlyDownloads": 300,
       "totalDownloads": null,
       "excluded": false
@@ -3246,19 +3246,7 @@
       "description": "Check if the program is running on a Raspberry Pi",
       "version": "1.1.1",
       "monthlyDownloads": 75,
-      "yearlyDownloads": 387,
-      "totalDownloads": null,
-      "excluded": false
-    },
-    {
-      "registry": "npm",
-      "name": "coin-magnet",
-      "url": "https://www.npmjs.com/package/coin-magnet",
-      "repo": null,
-      "description": "Detects coinmarketcap fresh added coins",
-      "version": "1.0.0",
-      "monthlyDownloads": 73,
-      "yearlyDownloads": 244,
+      "yearlyDownloads": 388,
       "totalDownloads": null,
       "excluded": false
     },
@@ -3282,7 +3270,19 @@
       "description": "Convert any encoding to any encoding",
       "version": "1.1.0",
       "monthlyDownloads": 73,
-      "yearlyDownloads": 287,
+      "yearlyDownloads": 288,
+      "totalDownloads": null,
+      "excluded": false
+    },
+    {
+      "registry": "npm",
+      "name": "coin-magnet",
+      "url": "https://www.npmjs.com/package/coin-magnet",
+      "repo": null,
+      "description": "Detects coinmarketcap fresh added coins",
+      "version": "1.0.0",
+      "monthlyDownloads": 70,
+      "yearlyDownloads": 244,
       "totalDownloads": null,
       "excluded": false
     },
@@ -3293,20 +3293,8 @@
       "repo": null,
       "description": "Load environment variables from the cloud. cenv may be loaded from the code or used as a cli.",
       "version": "1.0.0-alpha",
-      "monthlyDownloads": 69,
-      "yearlyDownloads": 482,
-      "totalDownloads": null,
-      "excluded": false
-    },
-    {
-      "registry": "npm",
-      "name": "http-tester",
-      "url": "https://www.npmjs.com/package/http-tester",
-      "repo": null,
-      "description": "Simple library created in a hurry to test and log HTTP requests.",
-      "version": "0.1.1",
       "monthlyDownloads": 65,
-      "yearlyDownloads": 247,
+      "yearlyDownloads": 481,
       "totalDownloads": null,
       "excluded": false
     },
@@ -3317,8 +3305,8 @@
       "repo": null,
       "description": "Easily download OnlyFans content",
       "version": "1.0.0",
-      "monthlyDownloads": 65,
-      "yearlyDownloads": 188,
+      "monthlyDownloads": 64,
+      "yearlyDownloads": 190,
       "totalDownloads": null,
       "excluded": false
     },
@@ -3329,7 +3317,7 @@
       "repo": "conditional-race",
       "description": "[![Build Status](https://travis-ci.org/rodrigogs/conditional-race.svg?branch=master)](https://travis-ci.org/rodrigogs/conditional-race) [![Maintainability](https://api.codeclimate.com/v1/badges/daa916d68e2291a6352a/maintainability)](https://codeclimate.co",
       "version": "1.0.0",
-      "monthlyDownloads": 62,
+      "monthlyDownloads": 60,
       "yearlyDownloads": 333,
       "totalDownloads": null,
       "excluded": false
@@ -3341,8 +3329,20 @@
       "repo": null,
       "description": "Crawls random quotes from kinkyquotes.com.",
       "version": "1.0.1",
-      "monthlyDownloads": 60,
+      "monthlyDownloads": 59,
       "yearlyDownloads": 219,
+      "totalDownloads": null,
+      "excluded": false
+    },
+    {
+      "registry": "npm",
+      "name": "http-tester",
+      "url": "https://www.npmjs.com/package/http-tester",
+      "repo": null,
+      "description": "Simple library created in a hurry to test and log HTTP requests.",
+      "version": "0.1.1",
+      "monthlyDownloads": 58,
+      "yearlyDownloads": 244,
       "totalDownloads": null,
       "excluded": false
     },
@@ -3353,20 +3353,8 @@
       "repo": null,
       "description": null,
       "version": "0.0.0",
-      "monthlyDownloads": 58,
-      "yearlyDownloads": 1121,
-      "totalDownloads": null,
-      "excluded": true
-    },
-    {
-      "registry": "npm",
-      "name": "payowl",
-      "url": "https://www.npmjs.com/package/payowl",
-      "repo": null,
-      "description": "Detect websites protected by paywall applications",
-      "version": "0.0.1-ALPHA",
-      "monthlyDownloads": 53,
-      "yearlyDownloads": 185,
+      "monthlyDownloads": 57,
+      "yearlyDownloads": 1120,
       "totalDownloads": null,
       "excluded": true
     },
@@ -3377,10 +3365,22 @@
       "repo": "vuejs-noty",
       "description": "Noty plugin for Vue.js 2 and 3",
       "version": "0.1.5-beta-2",
-      "monthlyDownloads": 52,
-      "yearlyDownloads": 212,
+      "monthlyDownloads": 53,
+      "yearlyDownloads": 213,
       "totalDownloads": null,
       "excluded": false
+    },
+    {
+      "registry": "npm",
+      "name": "payowl",
+      "url": "https://www.npmjs.com/package/payowl",
+      "repo": null,
+      "description": "Detect websites protected by paywall applications",
+      "version": "0.0.1-ALPHA",
+      "monthlyDownloads": 52,
+      "yearlyDownloads": 185,
+      "totalDownloads": null,
+      "excluded": true
     },
     {
       "registry": "npm",
@@ -3389,8 +3389,8 @@
       "repo": null,
       "description": null,
       "version": "0.0.0",
-      "monthlyDownloads": 49,
-      "yearlyDownloads": 225,
+      "monthlyDownloads": 48,
+      "yearlyDownloads": 224,
       "totalDownloads": null,
       "excluded": true
     },
@@ -3425,8 +3425,8 @@
       "repo": "serverless-finch",
       "description": "Deploy your serverless static website to AWS S3.",
       "version": "3.0.0",
-      "monthlyDownloads": 42,
-      "yearlyDownloads": 170,
+      "monthlyDownloads": 43,
+      "yearlyDownloads": 172,
       "totalDownloads": null,
       "excluded": false
     },
@@ -3437,20 +3437,8 @@
       "repo": null,
       "description": "[![Code Climate](https://codeclimate.com/github/rodrigogs/ilsap/badges/gpa.svg)](https://codeclimate.com/github/rodrigogs/ilsap) [![dependencies Status](https://david-dm.org/rodrigogs/ilsap/status.svg)](https://david-dm.org/rodrigogs/ilsap) [![devDependen",
       "version": "0.0.0",
-      "monthlyDownloads": 41,
-      "yearlyDownloads": 216,
-      "totalDownloads": null,
-      "excluded": true
-    },
-    {
-      "registry": "npm",
-      "name": "@rodrigogs/serverless-router",
-      "url": "https://www.npmjs.com/package/@rodrigogs/serverless-router",
-      "repo": "serverless-router",
-      "description": "Serverless, minimalist, pluggable, universal router.",
-      "version": "0.0.1",
       "monthlyDownloads": 40,
-      "yearlyDownloads": 175,
+      "yearlyDownloads": 216,
       "totalDownloads": null,
       "excluded": true
     },
@@ -3462,7 +3450,31 @@
       "description": null,
       "version": "0.0.0",
       "monthlyDownloads": 40,
-      "yearlyDownloads": 141,
+      "yearlyDownloads": 142,
+      "totalDownloads": null,
+      "excluded": true
+    },
+    {
+      "registry": "npm",
+      "name": "@rodrigogs/serverless-router",
+      "url": "https://www.npmjs.com/package/@rodrigogs/serverless-router",
+      "repo": "serverless-router",
+      "description": "Serverless, minimalist, pluggable, universal router.",
+      "version": "0.0.1",
+      "monthlyDownloads": 38,
+      "yearlyDownloads": 175,
+      "totalDownloads": null,
+      "excluded": true
+    },
+    {
+      "registry": "npm",
+      "name": "noipjs",
+      "url": "https://www.npmjs.com/package/noipjs",
+      "repo": null,
+      "description": null,
+      "version": "0.0.0",
+      "monthlyDownloads": 38,
+      "yearlyDownloads": 186,
       "totalDownloads": null,
       "excluded": true
     },
@@ -3473,22 +3485,10 @@
       "repo": null,
       "description": "",
       "version": "1.0.0",
-      "monthlyDownloads": 38,
+      "monthlyDownloads": 37,
       "yearlyDownloads": 311,
       "totalDownloads": null,
       "excluded": false
-    },
-    {
-      "registry": "npm",
-      "name": "noipjs",
-      "url": "https://www.npmjs.com/package/noipjs",
-      "repo": null,
-      "description": null,
-      "version": "0.0.0",
-      "monthlyDownloads": 38,
-      "yearlyDownloads": 185,
-      "totalDownloads": null,
-      "excluded": true
     },
     {
       "registry": "npm",
@@ -3497,20 +3497,8 @@
       "repo": null,
       "description": null,
       "version": "0.0.0",
-      "monthlyDownloads": 33,
-      "yearlyDownloads": 149,
-      "totalDownloads": null,
-      "excluded": true
-    },
-    {
-      "registry": "npm",
-      "name": "rodrigo",
-      "url": "https://www.npmjs.com/package/rodrigo",
-      "repo": null,
-      "description": "",
-      "version": "0.0.0",
       "monthlyDownloads": 32,
-      "yearlyDownloads": 126,
+      "yearlyDownloads": 149,
       "totalDownloads": null,
       "excluded": true
     },
@@ -3522,7 +3510,19 @@
       "description": "Yet to describe",
       "version": "0.0.0",
       "monthlyDownloads": 31,
-      "yearlyDownloads": 159,
+      "yearlyDownloads": 160,
+      "totalDownloads": null,
+      "excluded": true
+    },
+    {
+      "registry": "npm",
+      "name": "rodrigo",
+      "url": "https://www.npmjs.com/package/rodrigo",
+      "repo": null,
+      "description": "",
+      "version": "0.0.0",
+      "monthlyDownloads": 31,
+      "yearlyDownloads": 126,
       "totalDownloads": null,
       "excluded": true
     },
@@ -3533,7 +3533,7 @@
       "repo": null,
       "description": "",
       "version": "0.0.0",
-      "monthlyDownloads": 31,
+      "monthlyDownloads": 30,
       "yearlyDownloads": 123,
       "totalDownloads": null,
       "excluded": true
@@ -3545,32 +3545,8 @@
       "repo": "dynamoose-plugin-optimistic-locking",
       "description": "A Dynamoose plugin that implements optimistic locking for db writes",
       "version": "0.0.1",
-      "monthlyDownloads": 30,
+      "monthlyDownloads": 29,
       "yearlyDownloads": 143,
-      "totalDownloads": null,
-      "excluded": true
-    },
-    {
-      "registry": "npm",
-      "name": "cannoneer",
-      "url": "https://www.npmjs.com/package/cannoneer",
-      "repo": null,
-      "description": null,
-      "version": "0.0.0-SCRAP",
-      "monthlyDownloads": 30,
-      "yearlyDownloads": 208,
-      "totalDownloads": null,
-      "excluded": true
-    },
-    {
-      "registry": "npm",
-      "name": "cusparada",
-      "url": "https://www.npmjs.com/package/cusparada",
-      "repo": null,
-      "description": "",
-      "version": "0.0.0",
-      "monthlyDownloads": 30,
-      "yearlyDownloads": 146,
       "totalDownloads": null,
       "excluded": true
     },
@@ -3581,20 +3557,32 @@
       "repo": null,
       "description": "",
       "version": "0.0.0",
-      "monthlyDownloads": 30,
-      "yearlyDownloads": 139,
+      "monthlyDownloads": 29,
+      "yearlyDownloads": 140,
       "totalDownloads": null,
       "excluded": true
     },
     {
       "registry": "npm",
-      "name": "habilis",
-      "url": "https://www.npmjs.com/package/habilis",
+      "name": "broad",
+      "url": "https://www.npmjs.com/package/broad",
       "repo": null,
-      "description": null,
+      "description": "",
+      "version": "1.0.0",
+      "monthlyDownloads": 28,
+      "yearlyDownloads": 165,
+      "totalDownloads": null,
+      "excluded": false
+    },
+    {
+      "registry": "npm",
+      "name": "cusparada",
+      "url": "https://www.npmjs.com/package/cusparada",
+      "repo": null,
+      "description": "",
       "version": "0.0.0",
-      "monthlyDownloads": 30,
-      "yearlyDownloads": 155,
+      "monthlyDownloads": 28,
+      "yearlyDownloads": 146,
       "totalDownloads": null,
       "excluded": true
     },
@@ -3605,8 +3593,32 @@
       "repo": null,
       "description": null,
       "version": "0.0.0",
-      "monthlyDownloads": 29,
-      "yearlyDownloads": 150,
+      "monthlyDownloads": 28,
+      "yearlyDownloads": 151,
+      "totalDownloads": null,
+      "excluded": true
+    },
+    {
+      "registry": "npm",
+      "name": "cannoneer",
+      "url": "https://www.npmjs.com/package/cannoneer",
+      "repo": null,
+      "description": null,
+      "version": "0.0.0-SCRAP",
+      "monthlyDownloads": 27,
+      "yearlyDownloads": 208,
+      "totalDownloads": null,
+      "excluded": true
+    },
+    {
+      "registry": "npm",
+      "name": "habilis",
+      "url": "https://www.npmjs.com/package/habilis",
+      "repo": null,
+      "description": null,
+      "version": "0.0.0",
+      "monthlyDownloads": 27,
+      "yearlyDownloads": 155,
       "totalDownloads": null,
       "excluded": true
     },
@@ -3617,34 +3629,10 @@
       "repo": null,
       "description": "Stupidly small and fast object deep cloner",
       "version": "1.0.0",
-      "monthlyDownloads": 28,
+      "monthlyDownloads": 27,
       "yearlyDownloads": 127,
       "totalDownloads": null,
       "excluded": false
-    },
-    {
-      "registry": "npm",
-      "name": "broad",
-      "url": "https://www.npmjs.com/package/broad",
-      "repo": null,
-      "description": "",
-      "version": "1.0.0",
-      "monthlyDownloads": 27,
-      "yearlyDownloads": 162,
-      "totalDownloads": null,
-      "excluded": false
-    },
-    {
-      "registry": "npm",
-      "name": "sadistic",
-      "url": "https://www.npmjs.com/package/sadistic",
-      "repo": null,
-      "description": "",
-      "version": "0.0.0",
-      "monthlyDownloads": 27,
-      "yearlyDownloads": 138,
-      "totalDownloads": null,
-      "excluded": true
     },
     {
       "registry": "npm",
@@ -3653,8 +3641,20 @@
       "repo": null,
       "description": null,
       "version": "0.0.0",
-      "monthlyDownloads": 26,
+      "monthlyDownloads": 25,
       "yearlyDownloads": 140,
+      "totalDownloads": null,
+      "excluded": true
+    },
+    {
+      "registry": "npm",
+      "name": "sadistic",
+      "url": "https://www.npmjs.com/package/sadistic",
+      "repo": null,
+      "description": "",
+      "version": "0.0.0",
+      "monthlyDownloads": 24,
+      "yearlyDownloads": 138,
       "totalDownloads": null,
       "excluded": true
     },
@@ -3665,8 +3665,8 @@
       "repo": null,
       "description": "",
       "version": "0.0.0",
-      "monthlyDownloads": 21,
-      "yearlyDownloads": 127,
+      "monthlyDownloads": 19,
+      "yearlyDownloads": 126,
       "totalDownloads": null,
       "excluded": true
     },
@@ -3687,7 +3687,7 @@
     {
       "repo": "NousResearch/hermes-agent",
       "url": "https://github.com/NousResearch/hermes-agent",
-      "stars": 278622,
+      "stars": 278869,
       "mergedPrs": 0,
       "prsOpened": 40,
       "commits": 1,
@@ -3699,7 +3699,7 @@
     {
       "repo": "RocketChat/Rocket.Chat",
       "url": "https://github.com/RocketChat/Rocket.Chat",
-      "stars": 46950,
+      "stars": 46967,
       "mergedPrs": 1,
       "prsOpened": 1,
       "commits": 2,
@@ -3717,7 +3717,7 @@
     {
       "repo": "nesquena/hermes-webui",
       "url": "https://github.com/nesquena/hermes-webui",
-      "stars": 19947,
+      "stars": 19949,
       "mergedPrs": 5,
       "prsOpened": 8,
       "commits": 52,
@@ -3773,7 +3773,7 @@
     {
       "repo": "Geocld/XStreaming",
       "url": "https://github.com/Geocld/XStreaming",
-      "stars": 1026,
+      "stars": 1027,
       "mergedPrs": 1,
       "prsOpened": 1,
       "commits": 2,
@@ -3828,8 +3828,8 @@
   "totals": {
     "stars": 1740,
     "repos": 93,
-    "monthlyDownloads": 42503,
+    "monthlyDownloads": 41488,
     "packages": 43,
-    "releaseDownloads": 10092
+    "releaseDownloads": 10157
   }
 }
